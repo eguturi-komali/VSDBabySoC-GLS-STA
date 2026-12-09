@@ -111,7 +111,7 @@ Using the 10.00 ns reference results and applying the 14.00 ns clock period (+4.
 - Predicted Setup Slack: -23.0861 + 4.00 - 0.35 = -19.4361 ns (VIOLATED)
 - Predicted Hold Slack: +1.1249 - 0.05 = +1.0749 ns (MET)
 <img width="1083" height="1600" alt="Predictions" src="https://github.com/user-attachments/assets/11a37094-3268-4799-a004-5a7bad24ad69" />
-<img width="1920" height="923" alt="setup_slack" src="https://github.com/user-attachments/assets/56caa1b9-db29-4b72-b89a-72a0cabcfaf3" />
+
 <img width="1074" height="1600" alt="Predictions-2" src="https://github.com/user-attachments/assets/e22c15bc-82dc-4f76-a029-f22b6fcfe238" />
 
 
@@ -143,9 +143,9 @@ Step 5: Deep Dive at ss_n40C_1v40
 cd ~/VSDBabySoC
 sta -exit step5_deep_dive.tcl | tee step5_ss_n40C_1v40_paths.txt
 
-<img width="1920" height="923" alt="worst_hold_path" src="https://github.com/user-attachments/assets/f979ddef-952a-44f6-a06b-679ca9453ad6" />
-<img width="1920" height="923" alt="worst_setup_path" src="https://github.com/user-attachments/assets/38a0bfd4-0c41-424c-9e29-2a692c224a52" />
 
+<img width="1920" height="923" alt="worst_setup_path" src="https://github.com/user-attachments/assets/38a0bfd4-0c41-424c-9e29-2a692c224a52" />
+<img width="1920" height="923" alt="worst_hold_path" src="https://github.com/user-attachments/assets/f979ddef-952a-44f6-a06b-679ca9453ad6" />
 <img width="842" height="1280" alt="Step5" src="https://github.com/user-attachments/assets/3b8cc988-1c95-4c62-a830-0f17d4a00afb" />
 <img width="1280" height="715" alt="Step5_1" src="https://github.com/user-attachments/assets/5fe16e41-570c-43e0-b731-c368dd45b452" />
 
