@@ -179,7 +179,9 @@ Step 6: Think and Answer
 - Each corner in the hint repo is tested with its own tuned clock period (set just above that corner's critical path delay) instead of one fixed period (10 ns or 14 ns) for all 13 corners, which naturally keeps slack just above 0.00 ns.
 
 <img width="1240" height="1280" alt="Step-6" src="https://github.com/user-attachments/assets/009bdcb6-1b2d-4c50-b334-a1b63b94940b" />
-<img width="886" height="1280" alt="Step_6-2" src="https://github.com/user-attachments/assets/aca8a4ee-3a82-400f-a0dc-e5338e879a65" />
+<img width="1280" height="863" alt="photo_6122837615938573551_y" src="https://github.com/user-attachments/assets/dc9110e4-ffd0-48a0-97c5-45579a9c5f4f" />
+<img width="1280" height="1103" alt="photo_6122837615938573552_y" src="https://github.com/user-attachments/assets/79a7143c-f07d-4ae9-9e2b-fa2cce9ac76e" />
+
 
 
 Conclusion
