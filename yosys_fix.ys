@@ -1,0 +1,16 @@
+read_verilog ./module/vsdbabysoc.v
+read_verilog -I./include ../output/compiled_tlv/rvmyth.v
+read_verilog -I./include ./module/clk_gate.v
+read_verilog -lib ../output/synth/avsdpll_bb.v
+read_verilog -lib ../output/synth/avsddac_bb.v
+read_liberty -lib ../output/synth/tt_no_iso.lib
+synth -top vsdbabysoc
+dfflibmap -liberty ../output/synth/tt_no_iso.lib
+opt
+abc -liberty ../output/synth/tt_no_iso.lib -script +strash;scorr;ifraig;retime;{D};strash;dch,-f;map,-p,-M,1,{D}
+flatten
+setundef -zero
+clean -purge
+rename -enumerate
+stat
+write_verilog -noattr ../output/synth/vsdbabysoc.synth.v

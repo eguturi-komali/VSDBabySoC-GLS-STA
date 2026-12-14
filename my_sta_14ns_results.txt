@@ -1,0 +1,46 @@
+OpenSTA 3.2.0 e360333b21 Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Corner             | Worst_Setup_Slack | Worst_Hold_Slack |      WNS |      TNS
+--------------------------------------------------------------------------------
+ff_100C_1v65       |            7.5320 |           0.1991 |   7.5320 |   0.0000
+Warning 1140: src/lib/avsdpll.lib line 1, library avsdpll already exists.
+Warning 1140: src/lib/avsddac.lib line 1, library avsddac already exists.
+ff_100C_1v95       |            8.4540 |           0.1460 |   8.4540 |   0.0000
+Warning 1140: src/lib/avsdpll.lib line 1, library avsdpll already exists.
+Warning 1140: src/lib/avsddac.lib line 1, library avsddac already exists.
+ff_n40C_1v56       |            5.3443 |           0.2415 |   5.3443 |   0.0000
+Warning 1140: src/lib/avsdpll.lib line 1, library avsdpll already exists.
+Warning 1140: src/lib/avsddac.lib line 1, library avsddac already exists.
+ff_n40C_1v65       |            6.5240 |           0.2051 |   6.5240 |   0.0000
+Warning 1140: src/lib/avsdpll.lib line 1, library avsdpll already exists.
+Warning 1140: src/lib/avsddac.lib line 1, library avsddac already exists.
+ff_n40C_1v76       |            7.5843 |           0.1743 |   7.5843 |   0.0000
+Warning 1140: src/lib/avsdpll.lib line 1, library avsdpll already exists.
+Warning 1140: src/lib/avsddac.lib line 1, library avsddac already exists.
+ff_n40C_1v95       |            8.7712 |           0.1375 |   8.7712 |   0.0000
+Warning 1140: src/lib/avsdpll.lib line 1, library avsdpll already exists.
+Warning 1140: src/lib/avsddac.lib line 1, library avsddac already exists.
+ss_100C_1v40       |           -8.3439 |           0.8553 |  -8.3439 | -5200.5686
+Warning 1140: src/lib/avsdpll.lib line 1, library avsdpll already exists.
+Warning 1140: src/lib/avsddac.lib line 1, library avsddac already exists.
+ss_100C_1v60       |           -1.4554 |           0.5920 |  -1.4554 | -282.2334
+Warning 1140: src/lib/avsdpll.lib line 1, library avsdpll already exists.
+Warning 1140: src/lib/avsddac.lib line 1, library avsddac already exists.
+ss_n40C_1v28       |          -43.8694 |           1.7796 | -43.8694 | -35610.4184
+Warning 1140: src/lib/avsdpll.lib line 1, library avsdpll already exists.
+Warning 1140: src/lib/avsddac.lib line 1, library avsddac already exists.
+ss_n40C_1v35       |          -26.2985 |           1.2975 | -26.2985 | -20996.8609
+Warning 1140: src/lib/avsdpll.lib line 1, library avsdpll already exists.
+Warning 1140: src/lib/avsddac.lib line 1, library avsddac already exists.
+ss_n40C_1v40       |          -19.4361 |           1.0749 | -19.4361 | -14621.6975
+Warning 1171: src/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 23, default_fanout_load is 0.0.
+Warning 1140: src/lib/avsdpll.lib line 1, library avsdpll already exists.
+Warning 1140: src/lib/avsddac.lib line 1, library avsddac already exists.
+tt_025C_1v80       |            5.7830 |           0.2596 |   5.7830 |   0.0000
+Warning 1140: src/lib/avsdpll.lib line 1, library avsdpll already exists.
+Warning 1140: src/lib/avsddac.lib line 1, library avsddac already exists.
+tt_100C_1v80       |            6.1082 |           0.2645 |   6.1082 |   0.0000
